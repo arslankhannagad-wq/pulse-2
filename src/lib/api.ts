@@ -1,5 +1,5 @@
 // Pulse Client Network Service with Authentication Attachments
-const BASE_URL = ''; // Default router to same hostname / server proxy routing
+const BASE_URL = 'https://pulse-2-5tbx.onrender.com'; // Default router to same hostname / server proxy routing
 
 export interface FetchOptions extends Omit<RequestInit, 'body'> {
   body?: any;
